@@ -1,3 +1,4 @@
 [[Home|home]]
+
 ### Components
-[[Alert|alert]]
+[[Alert|component.alert]]
