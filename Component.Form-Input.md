@@ -1,21 +1,21 @@
 ```
-    @component('bsComp::badge', ['type' => 'primary'])
-       Hello World!
+    @component('bsComp::form-input', ['type' => 'email', 'name' => 'user_email'])
+       @slot('placeholder', 'info@example.org')
     @endcomponent
 ```
  
 ## Parameters
  
-Parameter | Type | Description
---- | --- | ---
-type | string | one of the following values: primary, info, success, warning, danger, default (default)
-pill | bool | show as pill
-class | string | additional css classes
-id | string | html id
+Parameter   | Type   | Description
+---         | ---    | ---
+name        | string | name of the input
+type        | string | one of the following values: any supported type, text (default)
+class       | string | additional css classes
+id          | string | html id
  
 ## Slot
  
-Slot | Description
---- | ---
-Default | Message
- 
+Slot        | Description
+---         | ---
+Default     | value
+placeholder | placeholder
