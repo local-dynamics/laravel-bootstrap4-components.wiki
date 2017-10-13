@@ -15,7 +15,8 @@
 Parameter   | Type   | Description
 ---         | ---    | ---
 name        | string | name of the input
-placeholder | string   | Label for an optional empty-value
+options     | array  | array of key value pairs with  `value => label` 
+placeholder | string | Label for an optional empty-value
 class       | string | additional css classes
 id          | string | html id
  
