@@ -1,2 +1,4 @@
-Welcome to the laravel-bootstrap4-components wiki!
+# laravel-bootstrap4-components wiki 
 
+## Components
+[[Alert|alert]]
