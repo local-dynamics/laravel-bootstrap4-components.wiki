@@ -1,4 +1,7 @@
 [[Home|home]]
 
 ### Components
-[[Alert|component.alert]]
+[[Alert|Component.Alert]]
+[[Bade|Component.Badge]]
+[[Card|Component.Card]]
+[[Form|Component.Form]]
