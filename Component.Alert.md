@@ -8,7 +8,7 @@
 
 Parameter | Type     | Description
 ---         | ---    | ---
-type        | string | one of the following values: primary, info, success, warning, danger, default (default)
+type        | string | one of the following values: primary, info, success, warning, danger, info (default)
 dismissable | bool   | add close button
 animate     | bool   | fade in animation
 class       | string | additional css classes

@@ -20,3 +20,19 @@ Slot | Description
 --- | ---
 Default | the block-rows
  
+# Block-Row
+Row within a Block with 2 Columns
+
+## Parameters
+
+Parameter | Type     | Description
+---         | ---    | ---
+labelTooltip | string | add the string as tooltip for the left side of the column
+class       | string | additional css classes
+id          | string | html id
+
+## Slot
+
+Slot | Description
+--- | ---
+Default | the block-rows
