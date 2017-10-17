@@ -12,6 +12,7 @@ type        | string | one of the following values: primary, info, success, warn
 dismissable | bool   | add close button
 animate     | bool   | fade in animation
 class       | string | additional css classes
+style | string | additional css styles
 id          | string | html id
 
 ## Slot

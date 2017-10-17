@@ -19,6 +19,7 @@ method | string | method: post (default), get, put, delete, patch
 action | string | target url
 addCsrf | bool | add the CSRF field: true (default), false
 class | string | additional css classes
+style | string | additional css styles
 id | string | html id
 
 ## Slot

@@ -11,6 +11,7 @@ Parameter   | Type   | Description
 name        | string | name of the input
 rows        | string | number of rows to show (default: 3)
 class       | string | additional css classes
+style | string | additional css styles
 id          | string | html id
  
 ## Slot

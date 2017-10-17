@@ -18,6 +18,7 @@ name        | string | name of the input
 options     | array  | array of key value pairs with  `value => label` 
 placeholder | string | Label for an optional empty-value
 class       | string | additional css classes
+style | string | additional css styles
 id          | string | html id
  
 ## Slot
